@@ -42,7 +42,7 @@ function getFullOnClockUriCode(phoneNumber, employeeNumber) {
 }
 
 function getFullOffClockUriCode(phoneNumber, employeeNumber, workNumber) {
-    return `tel:${phoneNumber}` + pause(6) + "2" + pause(2) + employeeNumber + pause(6) + "1" + pause(4) + processWorkNumString(workNumber)
+    return `tel:${phoneNumber}` + pause(6) + "2" + pause(2) + employeeNumber + pause(6) + "1" + pause(2) + processWorkNumString(workNumber)
 }
 
 function pound() {
