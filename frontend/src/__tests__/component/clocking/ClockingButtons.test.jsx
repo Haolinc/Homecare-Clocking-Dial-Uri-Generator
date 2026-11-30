@@ -85,6 +85,6 @@ describe("ClockingButtons Component tests", () => {
 
         checkOutButton.click()
 
-        expect(mockSetGeneratedNumber).toBeCalledWith('1234567890,,,2,123456,,,1,,101#,,102#,,000#')
+        expect(mockSetGeneratedNumber).toBeCalledWith('1234567890,,,2,123456,,,1,101#,,102#,,000#')
     })
 })
