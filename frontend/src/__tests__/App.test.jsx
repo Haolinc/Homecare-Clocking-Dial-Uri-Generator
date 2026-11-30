@@ -28,7 +28,7 @@ vi.mock("../components/NavigationPanel", () => ({
 
 describe("App tests", () => {
     beforeEach(() => {
-        localStorage.clear()
+        localStorage?.clear()
         vi.spyOn(Storage.prototype, "getItem")
         vi.spyOn(Storage.prototype, "setItem")
     })
